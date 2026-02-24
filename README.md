@@ -87,6 +87,14 @@ docker-compose up --build
 
 ---
 
+## 📸 Screenshots
+
+| Home Page | Chatbot |
+|:---:|:---:|
+| *(Add Screenshot)* | *(Add Screenshot)* |
+
+---
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please fork the repository and submit a Pull Request.
@@ -97,3 +105,6 @@ Contributions are welcome! Please fork the repository and submit a Pull Request.
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+---
+
+Made with ❤️ by [Your Name]

@@ -1,0 +1,8 @@
+pandas
+numpy
+tensorflow
+flask
+textblob
+gunicorn
+cinemagoer
+thefuzz
